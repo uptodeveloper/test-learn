@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#7c3aed"/>
+  <path d="M90 70h140v100H90z" fill="#ddd6fe"/>
+  <circle cx="160" cy="120" r="22" fill="#7c3aed"/>
+  <text x="24" y="220" fill="#f5f3ff" font-size="26" font-family="Arial">ETC</text>
+</svg>

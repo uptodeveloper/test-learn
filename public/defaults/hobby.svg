@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#f59e0b"/>
+  <circle cx="88" cy="88" r="42" fill="#fde68a"/>
+  <path d="M44 190c36-42 73-60 116-60 47 0 81 14 116 60" fill="#fef3c7"/>
+  <text x="24" y="220" fill="#78350f" font-size="26" font-family="Arial">HOBBY</text>
+</svg>

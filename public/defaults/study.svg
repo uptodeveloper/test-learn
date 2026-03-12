@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#2563eb"/>
+  <rect x="56" y="52" width="86" height="120" rx="10" fill="#bfdbfe"/>
+  <rect x="160" y="52" width="104" height="120" rx="10" fill="#dbeafe"/>
+  <text x="24" y="220" fill="#eff6ff" font-size="26" font-family="Arial">STUDY</text>
+</svg>

@@ -2,12 +2,40 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
-@custom-variant dark (&:is(.dark *));
-
 @theme {
+  /* 색깔에 mint-500 을 추가한다 */
+  --color-mint-500: #d1ffff;
+  /* 색깔에 mycolor-400 을 추가한다 */
+  --color-mycolor-400: #c71eff;
+}
+@utility my-class {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  font-size: 20px;
+}
+/* globals.css */
+
+.my-element {
+  background: white; /* 1. 기본은 무조건 흰색 */
+  color: black;
+
+  @variant dark {
+    background: blue; /* 2. 다크 모드면 파란색 (여기서 확인!) */
+    color: white;
+  }
+
+  @variant hover {
+    background: red; /* 3. 마우스 올리면 빨간색 */
+  }
+}
+
+/* @custom-variant dark (&:is(.dark *)); */
+
+/* @theme {
   --color-muted: hsl(210 40% 96%);
   --color-muted-foreground: hsl(215.4 16.3% 46.9%);
-}
+} */
 /* :root {
   --background: #ffffff;
   --foreground: #171717;
@@ -75,7 +103,7 @@ body {
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.87 0.00 0);
+  --primary: oklch(0.87 0 0);
   --primary-foreground: oklch(0.205 0 0);
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);

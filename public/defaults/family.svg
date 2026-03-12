@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#db2777"/>
+  <circle cx="110" cy="96" r="28" fill="#fbcfe8"/>
+  <circle cx="160" cy="84" r="34" fill="#f9a8d4"/>
+  <circle cx="214" cy="98" r="28" fill="#fbcfe8"/>
+  <path d="M76 182c18-34 42-50 84-50 44 0 70 14 92 50" fill="#fce7f3"/>
+  <text x="24" y="220" fill="#500724" font-size="25" font-family="Arial">FAMILY</text>
+</svg>
